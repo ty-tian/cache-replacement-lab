@@ -2,6 +2,12 @@
 
 本项目在单级只读缓存模型中比较五种替换与填充策略，分析顺序扫描对热点数据的影响。SystemVerilog 模块实现了 Guard 策略中的连续访问检测器。
 
+## 在线重用预测实验
+
+[实验设计与结果](REUSE.md) · [在线感知机与计数器模型](reuse.cjs) · [原始记录](reuse.csv)
+
+运行 `node reuse.cjs` 比较六种策略。该实验独立于下方五策略基线和 Guard RTL 测试。
+
 ## 快速复现
 在项目目录运行以下命令。Node.js 24 首次运行从 NIST 下载矩阵并校验 SHA-256。RTL 测试独立运行，需要 Icarus Verilog。
 ~~~sh
